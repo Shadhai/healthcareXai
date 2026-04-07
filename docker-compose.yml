@@ -1,0 +1,13 @@
+version: '3.8'
+services:
+  healthcare-api:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      - ./data:/app/data
+      - ./models_saved:/app/models_saved
+    environment:
+      - API_BASE_URL=${API_BASE_URL:-}
+      - MODEL_NAME=${MODEL_NAME:-}
+      - HF_TOKEN=${HF_TOKEN:-}
