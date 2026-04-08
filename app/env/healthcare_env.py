@@ -54,7 +54,7 @@ class HealthcareEnvironment:
         elif self.task_level == "medium":
             self.resource_manager = ResourceManager(3, 5)
         else:
-            self.resource_manager = ResourceManager(2, 2)
+            self.resource_manager = ResourceManager(0, 2)
         
         self.last_state = self._get_state()
         return self.last_state
